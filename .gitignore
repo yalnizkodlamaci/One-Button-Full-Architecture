@@ -1,0 +1,9 @@
+#Visual Studio Çöp
+
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+*.log
